@@ -16,7 +16,3 @@ CREATE TABLE productos (
     categoria_id INT,
     FOREIGN KEY (categoria_id) REFERENCES categorias(id) ON DELETE CASCADE
 );
-
-INSERT INTO categorias (nombre, descripcion) VALUES 
-('Electrónica', 'Dispositivos electrónicos y gadgets'),
-('Oficina', 'Material y accesorios de oficina');
